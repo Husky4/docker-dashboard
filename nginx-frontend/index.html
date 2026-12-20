@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Docker Container Dashboard</title>
+    <title>Docker Dashboard</title>
+    <link rel="icon" type="image/x-icon" href="docker-dashboard.ico">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -60,18 +61,11 @@
     </script>
 </head>
 <body class="bg-blue-950 text-slate-200 min-h-screen flex flex-col">
-
-    <!-- Navbar -->
     <header class="bg-slate-900 border-b border-blue-900 shadow-md shadow-blue-900/20 sticky top-0 z-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex justify-between items-center">
             <div class="flex items-center space-x-3">
-                <!-- Docker-like Logo/Icon -->
-                <div class="bg-blue-600 p-2 rounded-lg text-white">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
-                    </svg>
-                </div>
-                <h1 class="text-xl font-bold text-blue-100 tracking-wide">Shipyard <span class="text-blue-500 font-medium">Dashboard</span></h1>
+                <img src="docker-dashboard.svg" class="w-10 h-10 object-contain" alt="Logo">
+                <h1 class="text-xl font-bold text-blue-100 tracking-wide">Docker <span class="text-blue-500 font-medium">Dashboard</span></h1>
             </div>
             
             <div class="flex items-center space-x-4">
@@ -135,7 +129,7 @@
     <!-- Footer -->
     <footer class="bg-slate-900 border-t border-blue-900/50 py-4 mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-blue-500/70">
-            Powered by Nginx &bull; Container Monitoring UI
+            Copyright © Husky Technologies 2024
         </div>
     </footer>
 
