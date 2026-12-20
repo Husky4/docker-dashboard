@@ -44,7 +44,7 @@ def get_container_data(c):
 @app.route("/info", methods=["GET"])
 def get_docker_info():
     info = client.info()
-    containers_list = client.containers.list()
+    containers_list = client.containers.list(all=True)
 
     with ThreadPoolExecutor(max_workers=10) as executor:
         containers = list(executor.map(get_container_data, containers_list))
